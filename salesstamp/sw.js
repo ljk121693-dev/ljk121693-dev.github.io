@@ -12,8 +12,8 @@ const SHELL = [BASE, `${BASE}manifest.webmanifest`, `${BASE}icons/icon-192.png`,
 // 앱 화면 스크립트(나중에 여는 화면 조각 포함)와 글꼴을 설치할 때 모두 받아 둬요. 그래야 인터넷이 끊겨도 어느 화면이든 열려요.
 async function precache() {
   const cache = await caches.open(CACHE);
-  await cache.addAll(SHELL);
-  await Promise.all(PRECACHE.map(file => cache.add(file).catch(() => undefined)));
+  await cache.addAll(SHELL.map(file => new Request(file, { cache: 'reload' })));
+  await Promise.all(PRECACHE.map(file => cache.add(new Request(file, { cache: 'reload' })).catch(() => undefined)));
 }
 
 self.addEventListener('install', event => {
@@ -31,7 +31,8 @@ self.addEventListener('fetch', event => {
   if (url.origin !== self.location.origin || !url.pathname.startsWith(BASE)) return;
   // 화면 이동(주소창 새로고침 포함)은 새 판을 먼저 받고, 안 되면 저장해 둔 첫 화면을 열어요.
   if (request.mode === 'navigate') {
-    event.respondWith(fetch(request).then(async response => {
+    // 브라우저 캐시(홈페이지는 10분)를 건너 서버에 새 판이 있는지 물어요. 업데이트 뒤 첫 실행에도 새 화면이 열려요.
+    event.respondWith(fetch(request.url, { cache: 'no-cache', credentials: 'same-origin' }).then(async response => {
       // 홈페이지는 앱 안 주소(/salesstamp/settings 등)를 404로 돌려줘요. 그때는 앱 첫 화면을 열고 주소는 앱이 읽어요.
       if (response.status === 404) return (await caches.match(BASE)) ?? response;
       if (response.ok && new URL(response.url).pathname === BASE) { const copy = response.clone(); caches.open(CACHE).then(cache => cache.put(BASE, copy)); }
