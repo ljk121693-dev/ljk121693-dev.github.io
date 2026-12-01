@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>페이지를 찾을 수 없어요 · Wooju AI Lab</title>
+<script>
+  // 세일즈스탬프 PC 웹앱(/salesstamp/...)의 화면 주소를 바로 열면 앱 첫 화면으로 보내고, 앱이 원래 주소로 되돌려요.
+  (function () {
+    var path = location.pathname;
+    if (path.indexOf('/salesstamp/') === 0 && path !== '/salesstamp/') {
+      location.replace('/salesstamp/?route=' + encodeURIComponent(path + location.search + location.hash));
+    }
+  })();
+</script>
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main style="max-width:640px;margin:15vh auto;padding:0 16px;text-align:center">
+    <h1>페이지를 찾을 수 없어요</h1>
+    <p><a href="/">처음 화면으로 가기</a></p>
+  </main>
+</body>
+</html>
