@@ -9,7 +9,7 @@
 <body>
 <main>
 <h1>스탬프,하루 개인정보 처리방침</h1>
-<p class="muted">시행일: 2026년 12월 1일</p>
+<p class="muted">시행일: 2026년 12월 4일</p>
 
 <h2>1. 총칙</h2>
 <p>Wooju AI Lab(이하 "운영자")은 '스탬프,하루'(이전 이름 '스캔스탬프 카메라'·'순간서랍', 이하 "앱") 이용자의 개인정보를 소중히 다루며, 「개인정보 보호법」 등 관련 법령을 지킵니다. 앱은 회원가입이 없고, 운영자가 따로 운영하는 서버도 없습니다. 이용자가 만든 사진과 기록은 이용자의 기기, 그리고 이용자가 직접 고른 폴더나 저장 공간에만 저장됩니다.</p>
@@ -26,6 +26,9 @@
 <tr><td>QR 코드 내용</td><td>QR 스캔을 쓸 때</td><td>화면에 보여주기, 이용자가 고르면 복사하거나 브라우저로 열기</td><td>저장하지 않음</td></tr>
 <tr><td>기기 식별자(안드로이드 광고 ID·앱 세트 ID, iOS 앱별 식별자), IP 주소와 이를 바탕으로 한 대략적 위치, 기기·앱 정보, 앱 사용 정보(앱 실행, 광고 조회·누름 등), 성능·오류 정보</td><td>광고가 표시될 때(광고 제거를 구매하지 않은 경우)</td><td>광고 표시, 광고 성과 측정·분석, 부정 클릭 방지(아래 8번)</td><td>Google 서버(운영자는 개인을 알아볼 수 있는 정보를 받지 않음)</td></tr>
 <tr><td>광고 제거 구매 여부</td><td>광고 제거를 구매하거나 구매를 복원할 때</td><td>광고를 없애기</td><td>이용자 기기(결제 정보는 Google Play·App Store가 처리)</td></tr>
+<tr><td>오류 정보(오류 내용과 발생한 코드 위치, 오류 직전의 화면 이동 기록, 기기 종류·운영체제·앱 버전, 무작위 설치 식별자)</td><td>앱이 꺼지거나 오류가 날 때</td><td>오류 원인 찾기와 수정(아래 8번). 사진·동영상, 메모·기록 내용, 위치, 이름 같은 정보는 보내지 않음</td><td>Sentry 서버(Functional Software, Inc.)</td></tr>
+<tr><td>앱 사용 기록(연 화면, 누른 기능 이름, 촬영·내보내기 장수와 종류, 구독 화면 열기와 구독 단계, 앱을 연 시각, 기기 종류·운영체제·앱 버전, 무작위 설치 식별자)</td><td>앱을 쓸 때</td><td>어떤 기능을 많이 쓰고 어디서 불편해하는지 알고 앱을 고치기(아래 8번). 사진·동영상, 메모·기록 내용, 위치, 이름 같은 정보는 보내지 않음</td><td>PostHog 서버(PostHog, Inc.)</td></tr>
+<tr><td>앱 업데이트 확인 정보(앱 버전, 운영체제, 무작위 설치 식별자)</td><td>앱을 열 때</td><td>고친 앱 코드 내려받기, 꼭 필요한 업데이트 안내</td><td>Expo 업데이트 서버(650 Industries, Inc.), 운영자 홈페이지(GitHub Pages)</td></tr>
 <tr><td>앱 진단 정보(안드로이드만)</td><td>글자 인식·문서 스캔 기능이 동작할 때</td><td>Google ML Kit의 오류 진단과 사용 통계(아래 4번)</td><td>Google 서버(운영자는 받지 않음)</td></tr>
 </table></div>
 
@@ -54,13 +57,19 @@
 <p>운영자는 이용자의 개인정보를 판매하지 않습니다. 앱 운영을 위해 다음 서비스가 정보를 처리합니다.</p>
 <div class="table-wrap"><table>
 <tr><th>받는 곳</th><th>목적</th><th>정보</th><th>보관</th></tr>
+<tr><td>Functional Software, Inc. (Sentry)</td><td>앱 오류 기록 보관과 분석</td><td>2번 표의 오류 정보</td><td>90일 뒤 삭제</td></tr>
+<tr><td>PostHog, Inc. (PostHog)</td><td>앱 사용 통계</td><td>2번 표의 앱 사용 기록</td><td>PostHog 정책에 따름</td></tr>
+<tr><td>650 Industries, Inc. (Expo)</td><td>앱 코드 업데이트 전달</td><td>2번 표의 앱 업데이트 확인 정보</td><td>Expo 정책에 따름</td></tr>
 <tr><td>Google LLC (Google AdMob)</td><td>광고 표시·측정, 부정 클릭 방지</td><td>2번 표의 광고 관련 정보</td><td>Google 정책에 따름</td></tr>
 <tr><td>Google LLC (Google Play 결제), Apple Inc. (App Store 결제)</td><td>광고 제거 결제와 구매 확인</td><td>결제 정보(각 스토어가 직접 처리, 운영자는 카드 정보를 받지 않음)</td><td>각 회사 정책에 따름</td></tr>
 </table></div>
-<p><strong>개인정보의 국외 이전</strong>: 광고 정보는 광고를 보여 주기 위해 국외 사업자인 Google에 전달됩니다.</p>
+<p><strong>개인정보의 국외 이전</strong>: 광고 정보는 광고를 보여 주기 위해 국외 사업자인 Google에, 오류 정보·앱 사용 기록·앱 업데이트 확인 정보는 앱을 고치고 업데이트하기 위해 국외 사업자인 Sentry·PostHog·Expo에 전달됩니다.</p>
 <div class="table-wrap"><table>
 <tr><th>이전받는 자(연락처)</th><th>이전 국가</th><th>시기와 방법</th><th>항목</th><th>목적</th><th>보유 기간</th></tr>
 <tr><td>Google LLC (<a href="https://support.google.com/policies/contact/general_privacy_form">개인정보 문의 양식</a>)</td><td>미국 등 Google이 서버를 운영하는 국가</td><td>광고를 불러오거나 표시할 때 인터넷으로 암호화(TLS)하여 전송</td><td>2번 표의 광고 관련 정보</td><td>광고 표시·측정, 부정 클릭 방지</td><td>Google 정책에 따름</td></tr>
+<tr><td>Functional Software, Inc. (Sentry, <a href="mailto:privacy@sentry.io">privacy@sentry.io</a>)</td><td>미국</td><td>오류가 날 때 인터넷으로 암호화(TLS)하여 전송</td><td>2번 표의 오류 정보</td><td>오류 원인 찾기와 수정</td><td>90일 뒤 삭제</td></tr>
+<tr><td>PostHog, Inc. (PostHog, <a href="mailto:privacy@posthog.com">privacy@posthog.com</a>)</td><td>미국</td><td>앱을 쓰는 동안 인터넷으로 암호화(TLS)하여 전송</td><td>2번 표의 앱 사용 기록</td><td>앱 사용 통계</td><td>PostHog 정책에 따름</td></tr>
+<tr><td>650 Industries, Inc. (Expo, <a href="mailto:privacy@expo.dev">privacy@expo.dev</a>)</td><td>미국</td><td>앱을 열 때 인터넷으로 암호화(TLS)하여 전송</td><td>2번 표의 앱 업데이트 확인 정보</td><td>앱 코드 업데이트 전달</td><td>Expo 정책에 따름</td></tr>
 </table></div>
 <p>이전을 원하지 않으면 광고 제거를 구매하거나, 휴대폰 설정에서 광고 ID를 삭제할 수 있습니다(7번). 광고 제거를 구매하면 앱은 광고 기능을 시작하지 않습니다.</p>
 <p>Google AdMob이 정보를 다루는 방식은 <a href="https://policies.google.com/technologies/partner-sites">Google 파트너 사이트·앱에서의 데이터 사용</a>에서 볼 수 있습니다. 이 밖에 이용자가 직접 고른 다음 경우에는 이용자의 요청에 따라 정보가 전달됩니다.</p>
@@ -93,7 +102,10 @@
 <li>광고를 위해 Google이 2번 표의 광고 관련 정보를 처리합니다. 앱은 iOS에서 추적 허용을 요청하지 않으므로, iOS에서는 광고 식별자(IDFA)를 쓰지 않고 이용자를 다른 회사 앱·웹사이트에 걸쳐 추적하지 않습니다.</li>
 <li>광고 제거 결제는 Google Play 또는 App Store가 처리하며, 운영자는 이름·카드 번호 같은 결제 정보를 받지 않습니다. 앱은 구매 여부만 휴대폰에서 스토어에 확인합니다.</li>
 <li>유럽 경제 지역·영국 등 동의가 필요한 지역에서는 광고 전에 동의 화면이 나오며, 앱 설정의 '광고 개인정보 선택'에서 언제든 바꿀 수 있습니다.</li>
-<li>운영자가 따로 넣은 사용 분석 도구는 없습니다. 안드로이드의 Google ML Kit 진단 정보는 위 4번과 같습니다.</li>
+<li>앱이 꺼지거나 오류가 나면, 원인을 찾아 고치기 위해 오류 정보(2번 표)를 Sentry로 보냅니다. 화면 녹화 기능은 쓰지 않으며, 사진·동영상과 메모·기록 내용, 위치는 보내지 않습니다. 오류 기록은 90일 뒤 지워집니다.</li>
+<li>앱을 열 때 고친 앱 코드가 있는지 Expo 업데이트 서버에 확인하고, 꼭 필요한 업데이트가 있으면 안내합니다.</li>
+<li>어떤 기능을 많이 쓰고 어디서 불편해하는지 알기 위해 앱 사용 기록(2번 표)을 PostHog로 보냅니다. 연 화면, 누른 기능 이름, 촬영·내보내기 장수, 구독 단계만 보내며, 화면 녹화는 하지 않고 사진·동영상과 메모·기록 내용, 위치는 보내지 않습니다. 이 기록으로 이용자를 다른 회사 앱·웹사이트에 걸쳐 추적하거나 광고에 쓰지 않습니다.</li>
+<li>안드로이드의 Google ML Kit 진단 정보는 위 4번과 같습니다.</li>
 </ul>
 
 <h3>행태정보의 수집·이용과 거부</h3>
