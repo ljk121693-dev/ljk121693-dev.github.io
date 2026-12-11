@@ -1,0 +1,774 @@
+{
+ "version": 1,
+ "groups": [
+  {
+   "id": "seol",
+   "name": "설날",
+   "pun": "복 많이 받아요",
+   "palette": [
+    "#E8453C",
+    "#2F9BE6",
+    "#E8A400"
+   ],
+   "band": "#FFE3DF",
+   "opens": "2027-01-20"
+  },
+  {
+   "id": "newyear",
+   "name": "새해",
+   "pun": "새해 복 많이",
+   "palette": [
+    "#E8A400",
+    "#FF5C8A",
+    "#2F9BE6"
+   ],
+   "band": "#FFF1C2",
+   "opens": "2026-12-15"
+  }
+ ],
+ "items": [
+  {
+   "id": "seol-1-1",
+   "group": "seol",
+   "name": "색동 한복",
+   "ratio": 0.5837,
+   "hole": [
+    0.2552,
+    0.1571,
+    0.5594,
+    0.2837
+   ],
+   "image": "seol-1-1.webp",
+   "mask": "seol-1-1-hole.png"
+  },
+  {
+   "id": "seol-1-2",
+   "group": "seol",
+   "name": "복건 도령",
+   "ratio": 0.6535,
+   "hole": [
+    0.25,
+    0.2283,
+    0.4639,
+    0.2402
+   ],
+   "image": "seol-1-2.webp",
+   "mask": "seol-1-2-hole.png"
+  },
+  {
+   "id": "seol-1-3",
+   "group": "seol",
+   "name": "호랑이 복주머니",
+   "ratio": 0.6332,
+   "hole": [
+    0.1812,
+    0.1865,
+    0.4951,
+    0.2418
+   ],
+   "image": "seol-1-3.webp",
+   "mask": "seol-1-3-hole.png"
+  },
+  {
+   "id": "seol-1-4",
+   "group": "seol",
+   "name": "연 날리는 조바위",
+   "ratio": 0.8271,
+   "hole": [
+    0.1568,
+    0.2043,
+    0.6485,
+    0.3694
+   ],
+   "image": "seol-1-4.webp",
+   "mask": "seol-1-4-hole.png"
+  },
+  {
+   "id": "seol-1-5",
+   "group": "seol",
+   "name": "떡국 점프",
+   "ratio": 0.926,
+   "hole": [
+    0.322,
+    0.0852,
+    0.3511,
+    0.2735
+   ],
+   "image": "seol-1-5.webp",
+   "mask": "seol-1-5-hole.png"
+  },
+  {
+   "id": "seol-1-6",
+   "group": "seol",
+   "name": "복주머니 브이",
+   "ratio": 0.7638,
+   "hole": [
+    0.1281,
+    0.2128,
+    0.5571,
+    0.3489
+   ],
+   "image": "seol-1-6.webp",
+   "mask": "seol-1-6-hole.png"
+  },
+  {
+   "id": "seol-2-1",
+   "group": "seol",
+   "name": "까치",
+   "ratio": 0.9673,
+   "hole": [
+    0.0654,
+    0.2122,
+    0.6266,
+    0.2551
+   ],
+   "image": "seol-2-1.webp",
+   "mask": "seol-2-1-hole.png"
+  },
+  {
+   "id": "seol-2-2",
+   "group": "seol",
+   "name": "방패연",
+   "ratio": 0.9317,
+   "hole": [
+    0.347,
+    0.1707,
+    0.2996,
+    0.245
+   ],
+   "image": "seol-2-2.webp",
+   "mask": "seol-2-2-hole.png"
+  },
+  {
+   "id": "seol-2-3",
+   "group": "seol",
+   "name": "윷",
+   "ratio": 0.7918,
+   "hole": [
+    0.2861,
+    0.1163,
+    0.3634,
+    0.2673
+   ],
+   "image": "seol-2-3.webp",
+   "mask": "seol-2-3-hole.png"
+  },
+  {
+   "id": "seol-2-5",
+   "group": "seol",
+   "name": "곶감",
+   "ratio": 0.7446,
+   "hole": [
+    0.2849,
+    0.3009,
+    0.4244,
+    0.2835
+   ],
+   "image": "seol-2-5.webp",
+   "mask": "seol-2-5-hole.png"
+  },
+  {
+   "id": "seol-2-6",
+   "group": "seol",
+   "name": "약과",
+   "ratio": 0.7215,
+   "hole": [
+    0.2895,
+    0.2004,
+    0.4035,
+    0.2595
+   ],
+   "image": "seol-2-6.webp",
+   "mask": "seol-2-6-hole.png"
+  },
+  {
+   "id": "seol-3-1",
+   "group": "seol",
+   "name": "가래떡",
+   "ratio": 0.6881,
+   "hole": [
+    0.3263,
+    0.1996,
+    0.3414,
+    0.2661
+   ],
+   "image": "seol-3-1.webp",
+   "mask": "seol-3-1-hole.png"
+  },
+  {
+   "id": "seol-3-2",
+   "group": "seol",
+   "name": "만두",
+   "ratio": 0.9953,
+   "hole": [
+    0.408,
+    0.2512,
+    0.3019,
+    0.3357
+   ],
+   "image": "seol-3-2.webp",
+   "mask": "seol-3-2-hole.png"
+  },
+  {
+   "id": "seol-3-3",
+   "group": "seol",
+   "name": "식혜",
+   "ratio": 1.1935,
+   "hole": [
+    0.2884,
+    0.3266,
+    0.2632,
+    0.3492
+   ],
+   "image": "seol-3-3.webp",
+   "mask": "seol-3-3-hole.png"
+  },
+  {
+   "id": "seol-3-4",
+   "group": "seol",
+   "name": "유과",
+   "ratio": 0.8929,
+   "hole": [
+    0.3477,
+    0.1713,
+    0.2686,
+    0.2698
+   ],
+   "image": "seol-3-4.webp",
+   "mask": "seol-3-4-hole.png"
+  },
+  {
+   "id": "seol-3-5",
+   "group": "seol",
+   "name": "복조리",
+   "ratio": 0.8141,
+   "hole": [
+    0.147,
+    0.062,
+    0.7165,
+    0.4466
+   ],
+   "image": "seol-3-5.webp",
+   "mask": "seol-3-5-hole.png"
+  },
+  {
+   "id": "seol-3-6",
+   "group": "seol",
+   "name": "전",
+   "ratio": 0.8133,
+   "hole": [
+    0.343,
+    0.2189,
+    0.3166,
+    0.2897
+   ],
+   "image": "seol-3-6.webp",
+   "mask": "seol-3-6-hole.png"
+  },
+  {
+   "id": "seol-4-1",
+   "group": "seol",
+   "name": "아기 양",
+   "ratio": 0.8698,
+   "hole": [
+    0.2273,
+    0.1419,
+    0.5455,
+    0.3698
+   ],
+   "image": "seol-4-1.webp",
+   "mask": "seol-4-1-hole.png"
+  },
+  {
+   "id": "seol-4-2",
+   "group": "seol",
+   "name": "양 한복",
+   "ratio": 0.7253,
+   "hole": [
+    0.2604,
+    0.073,
+    0.5266,
+    0.8841
+   ],
+   "image": "seol-4-2.webp",
+   "mask": "seol-4-2-hole.png"
+  },
+  {
+   "id": "seol-4-3",
+   "group": "seol",
+   "name": "해돋이",
+   "ratio": 0.8763,
+   "hole": [
+    0.2512,
+    0.2348,
+    0.5096,
+    0.2935
+   ],
+   "image": "seol-4-3.webp",
+   "mask": "seol-4-3-hole.png"
+  },
+  {
+   "id": "seol-4-4",
+   "group": "seol",
+   "name": "학",
+   "ratio": 1.0229,
+   "hole": [
+    0.0652,
+    0.1833,
+    0.5723,
+    0.2667
+   ],
+   "image": "seol-4-4.webp",
+   "mask": "seol-4-4-hole.png"
+  },
+  {
+   "id": "seol-4-5",
+   "group": "seol",
+   "name": "소나무",
+   "ratio": 0.6168,
+   "hole": [
+    0.288,
+    0.2735,
+    0.4078,
+    0.2295
+   ],
+   "image": "seol-4-5.webp",
+   "mask": "seol-4-5-hole.png"
+  },
+  {
+   "id": "seol-4-6",
+   "group": "seol",
+   "name": "황금 돼지",
+   "ratio": 0.6522,
+   "hole": [
+    0.2367,
+    0.1804,
+    0.62,
+    0.5152
+   ],
+   "image": "seol-4-6.webp",
+   "mask": "seol-4-6-hole.png"
+  },
+  {
+   "id": "seol-5-1",
+   "group": "seol",
+   "name": "팽이치기",
+   "ratio": 0.871,
+   "hole": [
+    0.1358,
+    0.2022,
+    0.6173,
+    0.7376
+   ],
+   "image": "seol-5-1.webp",
+   "mask": "seol-5-1-hole.png"
+  },
+  {
+   "id": "seol-5-2",
+   "group": "seol",
+   "name": "굴레 아기",
+   "ratio": 0.885,
+   "hole": [
+    0.2853,
+    0.2775,
+    0.435,
+    0.345
+   ],
+   "image": "seol-5-2.webp",
+   "mask": "seol-5-2-hole.png"
+  },
+  {
+   "id": "seol-5-3",
+   "group": "seol",
+   "name": "널뛰기",
+   "ratio": 0.7583,
+   "hole": [
+    0.2088,
+    0.0938,
+    0.5797,
+    0.2
+   ],
+   "image": "seol-5-3.webp",
+   "mask": "seol-5-3-hole.png"
+  },
+  {
+   "id": "seol-5-4",
+   "group": "seol",
+   "name": "꽃신",
+   "ratio": 0.5924,
+   "hole": [
+    0.2949,
+    0.1386,
+    0.4407,
+    0.8233
+   ],
+   "image": "seol-5-4.webp",
+   "mask": "seol-5-4-hole.png"
+  },
+  {
+   "id": "seol-5-5",
+   "group": "seol",
+   "name": "두루마기",
+   "ratio": 0.8649,
+   "hole": [
+    0.0513,
+    0.1895,
+    0.8951,
+    0.2621
+   ],
+   "image": "seol-5-5.webp",
+   "mask": "seol-5-5-hole.png"
+  },
+  {
+   "id": "seol-5-6",
+   "group": "seol",
+   "name": "태극선",
+   "ratio": 0.6297,
+   "hole": [
+    0.3333,
+    0.2337,
+    0.3553,
+    0.3386
+   ],
+   "image": "seol-5-6.webp",
+   "mask": "seol-5-6-hole.png"
+  },
+  {
+   "id": "seol-6-1",
+   "group": "seol",
+   "name": "대추",
+   "ratio": 0.811,
+   "hole": [
+    0.3298,
+    0.0701,
+    0.3455,
+    0.4395
+   ],
+   "image": "seol-6-1.webp",
+   "mask": "seol-6-1-hole.png"
+  },
+  {
+   "id": "seol-6-2",
+   "group": "seol",
+   "name": "강정",
+   "ratio": 0.6424,
+   "hole": [
+    0.2818,
+    0.1744,
+    0.4467,
+    0.2958
+   ],
+   "image": "seol-6-2.webp",
+   "mask": "seol-6-2-hole.png"
+  },
+  {
+   "id": "seol-6-3",
+   "group": "seol",
+   "name": "경단",
+   "ratio": 0.9836,
+   "hole": [
+    0.3468,
+    0.1682,
+    0.3135,
+    0.3154
+   ],
+   "image": "seol-6-3.webp",
+   "mask": "seol-6-3-hole.png"
+  },
+  {
+   "id": "seol-6-4",
+   "group": "seol",
+   "name": "과일 접시",
+   "ratio": 0.7894,
+   "hole": [
+    0.3118,
+    0.184,
+    0.3708,
+    0.2993
+   ],
+   "image": "seol-6-4.webp",
+   "mask": "seol-6-4-hole.png"
+  },
+  {
+   "id": "seol-6-5",
+   "group": "seol",
+   "name": "세뱃돈 봉투",
+   "ratio": 0.7914,
+   "hole": [
+    0.3209,
+    0.068,
+    0.3582,
+    0.2902
+   ],
+   "image": "seol-6-5.webp",
+   "mask": "seol-6-5-hole.png"
+  },
+  {
+   "id": "seol-6-6",
+   "group": "seol",
+   "name": "바람개비 삿갓",
+   "ratio": 0.698,
+   "hole": [
+    0.2544,
+    0.0816,
+    0.655,
+    0.6408
+   ],
+   "image": "seol-6-6.webp",
+   "mask": "seol-6-6-hole.png"
+  },
+  {
+   "id": "ny-1-1",
+   "group": "newyear",
+   "name": "불꽃",
+   "ratio": 0.8714,
+   "hole": [
+    0.173,
+    0.1863,
+    0.6845,
+    0.5366
+   ],
+   "image": "ny-1-1.webp",
+   "mask": "ny-1-1-hole.png"
+  },
+  {
+   "id": "ny-1-2",
+   "group": "newyear",
+   "name": "파티 모자",
+   "ratio": 0.8305,
+   "hole": [
+    0.3451,
+    0.3138,
+    0.3123,
+    0.2322
+   ],
+   "image": "ny-1-2.webp",
+   "mask": "ny-1-2-hole.png"
+  },
+  {
+   "id": "ny-1-3",
+   "group": "newyear",
+   "name": "자명종",
+   "ratio": 0.9732,
+   "hole": [
+    0.395,
+    0.1241,
+    0.2475,
+    0.4355
+   ],
+   "image": "ny-1-3.webp",
+   "mask": "ny-1-3-hole.png"
+  },
+  {
+   "id": "ny-1-4",
+   "group": "newyear",
+   "name": "종",
+   "ratio": 0.9106,
+   "hole": [
+    0.4018,
+    0.0671,
+    0.2433,
+    0.4248
+   ],
+   "image": "ny-1-4.webp",
+   "mask": "ny-1-4-hole.png"
+  },
+  {
+   "id": "ny-1-5",
+   "group": "newyear",
+   "name": "왕관 망토",
+   "ratio": 0.8286,
+   "hole": [
+    0.3744,
+    0.2327,
+    0.2685,
+    0.2327
+   ],
+   "image": "ny-1-5.webp",
+   "mask": "ny-1-5-hole.png"
+  },
+  {
+   "id": "ny-1-6",
+   "group": "newyear",
+   "name": "풍선",
+   "ratio": 0.7541,
+   "hole": [
+    0.1495,
+    0.1598,
+    0.4647,
+    0.4139
+   ],
+   "image": "ny-1-6.webp",
+   "mask": "ny-1-6-hole.png"
+  },
+  {
+   "id": "ny-2-1",
+   "group": "newyear",
+   "name": "소원 별",
+   "ratio": 0.91,
+   "hole": [
+    0.3563,
+    0.2762,
+    0.292,
+    0.295
+   ],
+   "image": "ny-2-1.webp",
+   "mask": "ny-2-1-hole.png"
+  },
+  {
+   "id": "ny-2-2",
+   "group": "newyear",
+   "name": "무지개",
+   "ratio": 0.9845,
+   "hole": [
+    0.3559,
+    0.2528,
+    0.2793,
+    0.2838
+   ],
+   "image": "ny-2-2.webp",
+   "mask": "ny-2-2-hole.png"
+  },
+  {
+   "id": "ny-2-3",
+   "group": "newyear",
+   "name": "눈송이 털모자",
+   "ratio": 0.8849,
+   "hole": [
+    0.3408,
+    0.2877,
+    0.2937,
+    0.244
+   ],
+   "image": "ny-2-3.webp",
+   "mask": "ny-2-3-hole.png"
+  },
+  {
+   "id": "ny-2-4",
+   "group": "newyear",
+   "name": "초승달 등불",
+   "ratio": 0.8223,
+   "hole": [
+    0.3411,
+    0.2163,
+    0.5495,
+    0.3276
+   ],
+   "image": "ny-2-4.webp",
+   "mask": "ny-2-4-hole.png"
+  },
+  {
+   "id": "ny-2-5",
+   "group": "newyear",
+   "name": "홍등",
+   "ratio": 0.8684,
+   "hole": [
+    0.3535,
+    0.0439,
+    0.2601,
+    0.489
+   ],
+   "image": "ny-2-5.webp",
+   "mask": "ny-2-5-hole.png"
+  },
+  {
+   "id": "ny-2-6",
+   "group": "newyear",
+   "name": "금화",
+   "ratio": 1.1301,
+   "hole": [
+    0.2086,
+    0.1572,
+    0.2878,
+    0.3388
+   ],
+   "image": "ny-2-6.webp",
+   "mask": "ny-2-6-hole.png"
+  },
+  {
+   "id": "ny-3-1",
+   "group": "newyear",
+   "name": "바다 해돋이",
+   "ratio": 0.8044,
+   "hole": [
+    0.1704,
+    0.2097,
+    0.6591,
+    0.2762
+   ],
+   "image": "ny-3-1.webp",
+   "mask": "ny-3-1-hole.png"
+  },
+  {
+   "id": "ny-3-2",
+   "group": "newyear",
+   "name": "눈 덮인 산",
+   "ratio": 0.7642,
+   "hole": [
+    0.375,
+    0.0752,
+    0.3404,
+    0.4573
+   ],
+   "image": "ny-3-2.webp",
+   "mask": "ny-3-2-hole.png"
+  },
+  {
+   "id": "ny-3-3",
+   "group": "newyear",
+   "name": "아기 염소",
+   "ratio": 0.84,
+   "hole": [
+    0.3016,
+    0.2044,
+    0.3889,
+    0.3089
+   ],
+   "image": "ny-3-3.webp",
+   "mask": "ny-3-3-hole.png"
+  },
+  {
+   "id": "ny-3-4",
+   "group": "newyear",
+   "name": "코코아",
+   "ratio": 0.8947,
+   "hole": [
+    0.3382,
+    0.25,
+    0.5588,
+    0.2785
+   ],
+   "image": "ny-3-4.webp",
+   "mask": "ny-3-4-hole.png"
+  },
+  {
+   "id": "ny-3-5",
+   "group": "newyear",
+   "name": "선물 상자",
+   "ratio": 0.905,
+   "hole": [
+    0.32,
+    0.2647,
+    0.3,
+    0.2738
+   ],
+   "image": "ny-3-5.webp",
+   "mask": "ny-3-5-hole.png"
+  },
+  {
+   "id": "ny-3-6",
+   "group": "newyear",
+   "name": "물범",
+   "ratio": 0.8108,
+   "hole": [
+    0.2139,
+    0.1667,
+    0.3972,
+    0.295
+   ],
+   "image": "ny-3-6.webp",
+   "mask": "ny-3-6-hole.png"
+  }
+ ],
+ "note": "스탬프,하루 아이 꾸미기 템플릿 목록. opens 날짜부터 앱에 보이고 30일 동안 새 표시. 그림은 같은 폴더."
+}
