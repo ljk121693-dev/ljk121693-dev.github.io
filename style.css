@@ -24,3 +24,11 @@ th { background: #E9EBE6; }
 .muted { color: var(--muted); font-size: 14px; }
 footer { margin-top: 36px; color: var(--muted); font-size: 14px; }
 footer a { margin-right: 14px; }
+nav.toc { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px; margin-top: 18px; }
+nav.toc h2 { margin-top: 0; }
+nav.toc ol, section.faq ol { padding-left: 22px; margin: 8px 0; }
+nav.toc li { margin: 4px 0; }
+section.faq { scroll-margin-top: 12px; }
+section.faq p { margin: 8px 0; }
+section.faq .up { margin: 12px 0 0; font-size: 14px; text-align: right; }
+body.help h1 { font-size: 26px; line-height: 1.35; margin: 12px 0 8px; }
