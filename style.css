@@ -32,3 +32,14 @@ section.faq { scroll-margin-top: 12px; }
 section.faq p { margin: 8px 0; }
 section.faq .up { margin: 12px 0 0; font-size: 14px; text-align: right; }
 body.help h1 { font-size: 26px; line-height: 1.35; margin: 12px 0 8px; }
+/* 도움말 자주 묻는 질문: 질문만 보이고 누르면 펼쳐요(2026-12-13). */
+details.card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; margin-top: 10px; scroll-margin-top: 12px; }
+details.faq > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 12px 18px; border-radius: 16px; -webkit-tap-highlight-color: transparent; }
+details.faq > summary::-webkit-details-marker { display: none; }
+details.faq > summary h2 { flex: 1; margin: 0; font-size: 17px; line-height: 1.45; }
+details.faq > summary::after { content: ""; flex-shrink: 0; width: 8px; height: 8px; margin: -4px 4px 0 0; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); transition: transform .15s; }
+details.faq[open] > summary::after { margin-top: 4px; transform: rotate(225deg); }
+details.faq > summary:focus-visible { outline: 2px solid var(--daily); outline-offset: 2px; }
+details.faq .faq-body { padding: 0 18px 14px; border-top: 1px solid var(--border); }
+details.faq .faq-body p { margin: 10px 0 8px; }
+details.faq .faq-body ol { padding-left: 22px; margin: 8px 0; }
