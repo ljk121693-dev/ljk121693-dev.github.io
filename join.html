@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>스탬프,하루 가족 초대</title>
 <meta property="og:title" content="스탬프,하루 가족 초대">
-<meta property="og:description" content="누르면 초대 코드를 넣는 화면이 열려요.">
+<meta property="og:description" content="누르면 앱이 열리고 초대 코드가 저절로 들어가요.">
 <link rel="stylesheet" href="style.css">
 <style>
   /* 초대 코드는 주소의 # 뒤에만 있어요. # 뒤는 이 홈페이지 서버로 보내지지 않아요. */
@@ -20,13 +20,16 @@
   .row { display: flex; gap: 8px; margin-top: 10px; }
   .row .btn { flex: 1; min-width: 0; font-size: 15px; }
   .steps { padding-left: 20px; }
+  .btn.big { min-height: 64px; font-size: 20px; border-width: 2px; }
+  .help { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 14px 16px; margin-top: 12px; }
+  .help p { margin: 0 0 10px; font-size: 16px; }
   .hide { display: none; }
 </style>
 </head>
 <body>
 <main>
 <h1>가족 공유 초대</h1>
-<p>스탬프,하루 가족 공유에 초대받았어요. 앱에서 코드를 넣으면 가족이 올린 사진을 같이 볼 수 있어요.</p>
+<p>스탬프,하루 가족 공유에 초대받았어요. 아래 단추를 누르면 앱이 열리고 코드가 저절로 들어가요.</p>
 
 <div id="has-code" class="hide">
   <div class="codebox">
@@ -34,19 +37,23 @@
     <div class="code" id="code"></div>
     <button class="btn plain" id="copy" type="button">코드 복사</button>
   </div>
-  <p style="margin-top:16px"><a class="btn" id="open" href="#">앱에서 열기</a></p>
+  <p style="margin-top:16px"><a class="btn big" id="open" href="#">앱에서 열기</a></p>
+  <div class="help hide" id="stuck">
+    <p>앱이 열리지 않았나요? 카카오톡 안에서는 앱이 안 열릴 때가 있어요. 아래 단추로 휴대폰 브라우저에서 다시 열어 주세요.</p>
+    <a class="btn plain" id="external" href="#">다른 브라우저로 열기</a>
+  </div>
 </div>
 <p id="no-code" class="muted hide">주소에 초대 코드가 없어요. 초대한 가족에게 코드를 받아 주세요.</p>
 
 <h2>앱이 없다면</h2>
 <div class="row">
-  <a class="btn plain" href="https://play.google.com/store/apps/details?id=com.ljk121693.yourmoments">Google Play</a>
-  <a class="btn plain" href="https://apps.apple.com/app/id6826597929">App Store</a>
+  <a class="btn plain" id="play" href="https://play.google.com/store/apps/details?id=com.ljk121693.yourmoments">Google Play</a>
+  <a class="btn plain" id="appstore" href="https://apps.apple.com/app/id6826597929">App Store</a>
 </div>
 <ol class="steps">
-  <li>스탬프,하루를 설치해요.</li>
-  <li>앱 홈의 ‘가족 공유’에서 ‘코드로 들어가기’를 눌러요.</li>
-  <li>위 초대 코드를 넣어요. 코드는 초대한 날부터 7일 동안 쓸 수 있어요.</li>
+  <li>위 단추로 스탬프,하루를 설치해요.</li>
+  <li>설치한 앱을 처음 켜고 안내를 마치면 초대 코드가 채워진 화면이 저절로 열려요.</li>
+  <li>열리지 않으면 앱 홈의 ‘가족 공유’에서 ‘코드로 들어가기’를 눌러 위 코드를 넣어요. 코드는 초대한 날부터 7일 동안 쓸 수 있어요.</li>
 </ol>
 
 <footer>
@@ -61,24 +68,58 @@
   if (!code) { document.getElementById('no-code').className = 'muted'; return; }
   document.getElementById('has-code').className = '';
   document.getElementById('code').textContent = code.slice(0, 4) + ' ' + code.slice(4);
-  var play = 'https://play.google.com/store/apps/details?id=com.ljk121693.yourmoments';
+  var ua = navigator.userAgent;
+  var android = /Android/i.test(ua);
+  var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var kakao = /KAKAOTALK/i.test(ua);
+  // 앱이 없으면 플레이 스토어로 가요. 설치 정보(referrer)에 코드를 실어 보내서, 설치한 앱을 처음 켤 때 코드가 저절로 채워져요.
+  var play = 'https://play.google.com/store/apps/details?id=com.ljk121693.yourmoments&referrer=' + encodeURIComponent('family_join=' + code);
   var app = 'timestamp-scanner://family/join?code=' + code;
-  var android = /Android/i.test(navigator.userAgent);
-  // 안드로이드는 앱이 없으면 바로 Play 스토어로 가요. 아이폰은 앱이 없으면 아래 App Store 단추를 눌러요.
-  document.getElementById('open').href = android
-    ? 'intent://family/join?code=' + code + '#Intent;scheme=timestamp-scanner;package=com.ljk121693.yourmoments;S.browser_fallback_url=' + encodeURIComponent(play) + ';end'
-    : app;
-  var copy = document.getElementById('copy');
-  copy.addEventListener('click', function () {
-    var done = function () { copy.textContent = '복사했어요'; };
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code).then(done, function () { fallback(); });
+  var intent = 'intent://family/join?code=' + code + '#Intent;scheme=timestamp-scanner;package=com.ljk121693.yourmoments;S.browser_fallback_url=' + encodeURIComponent(play) + ';end';
+  var open = document.getElementById('open');
+  open.href = android ? intent : app;
+  document.getElementById('play').href = play;
+
+  // 앱스토어는 코드를 넘겨주지 않아요. 아이폰은 초대 주소를 복사해 두고, 설치한 앱이 처음 켜질 때 그 주소를 읽어요.
+  var link = 'https://ljk121693-dev.github.io/join#' + code;
+  function writeClip(text, done) {
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback);
     else fallback();
     function fallback() {
       var area = document.createElement('textarea');
-      area.value = code; document.body.appendChild(area); area.select();
-      try { document.execCommand('copy'); done(); } catch (e) { /* 직접 길게 눌러 복사 */ }
+      area.value = text; area.setAttribute('readonly', ''); area.style.position = 'fixed'; area.style.opacity = '0';
+      document.body.appendChild(area); area.select();
+      try { document.execCommand('copy'); if (done) done(); } catch (e) { /* 직접 길게 눌러 복사 */ }
       area.remove();
     }
+  }
+  document.getElementById('appstore').addEventListener('click', function () { if (ios) writeClip(link); });
+
+  // 카카오톡 안 브라우저에서 앱이 안 열리면(화면이 그대로면) 휴대폰 브라우저로 다시 여는 단추를 보여요.
+  var external = 'kakaotalk://web/openExternal?url=' + encodeURIComponent(location.href);
+  document.getElementById('external').href = kakao ? external : (android ? intent : app);
+  var stuckTimer = null;
+  function watchStuck() {
+    if (stuckTimer) clearTimeout(stuckTimer);
+    stuckTimer = setTimeout(function () { if (!document.hidden && kakao) document.getElementById('stuck').className = 'help'; }, 1800);
+  }
+  document.addEventListener('visibilitychange', function () { if (document.hidden && stuckTimer) { clearTimeout(stuckTimer); stuckTimer = null; } });
+  open.addEventListener('click', function () { if (ios) writeClip(link); watchStuck(); });
+
+  // 안드로이드는 페이지가 열리면 한 번 저절로 앱을 열어 봐요(앱이 없으면 플레이 스토어). 뒤로 돌아와도 다시 열지 않아요.
+  // 카카오톡 안 브라우저는 앱 열기 주소를 못 다루면 오류 화면으로 바뀔 수 있어서 저절로 열지 않고 큰 단추만 둬요.
+  try {
+    var key = 'join-tried-' + code;
+    if (android && !kakao && !sessionStorage.getItem(key)) {
+      sessionStorage.setItem(key, '1');
+      setTimeout(function () { location.href = intent; watchStuck(); }, 300);
+    }
+  } catch (e) { /* 저장소를 못 쓰면 단추로만 열어요 */ }
+
+  var copy = document.getElementById('copy');
+  copy.addEventListener('click', function () {
+    // 아이폰은 주소째 복사해요(앱이 처음 켜질 때 주소를 알아봐요). 앱 입력 칸에 붙여 넣어도 코드만 들어가요.
+    writeClip(ios ? link : code, function () { copy.textContent = '복사했어요'; });
   });
 })();
 </script>
